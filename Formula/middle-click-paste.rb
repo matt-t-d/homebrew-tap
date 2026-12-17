@@ -1,8 +1,8 @@
 class MiddleClickPaste < Formula
   desc "Linux-style select-to-copy and middle-click-to-paste for macOS"
   homepage "https://github.com/matt-t-d/middle-click-paste"
-  url "https://github.com/matt-t-d/middle-click-paste/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "e219ab0ae9e7cd6bda6ccd722c070911910b3c569e7bec732e7b3426ee6e404c"
+  url "https://github.com/matt-t-d/middle-click-paste/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "285f69e8a7636ccea2493338c12c2e681997e8a136e4377a79fe366c2042fc1b"
   license "MIT"
   head "https://github.com/matt-t-d/middle-click-paste.git", branch: "main"
 
