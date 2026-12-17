@@ -25,6 +25,6 @@ class MiddleClickPaste < Formula
   end
 
   test do
-    assert_match "install", shell_output("#{bin}/middle-click-paste --help 2>&1", 0)
+    assert_match "install", shell_output("#{bin}/middle-click-paste --help 2>&1")
   end
 end
