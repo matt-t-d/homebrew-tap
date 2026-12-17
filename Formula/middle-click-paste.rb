@@ -16,11 +16,12 @@ class MiddleClickPaste < Formula
   def caveats
     <<~EOS
       To start it now and at every login:
-        middle-click-paste install
+        #{opt_bin}/middle-click-paste install
 
       It copies itself to ~/.local/bin and runs from a LaunchAgent; grant that
-      copy Accessibility permission when macOS asks. Run `install` again after
-      `brew upgrade` to pick up the new version.
+      copy Accessibility permission when macOS asks. Run the same command after
+      `brew upgrade` to pick up the new version (use the full path: the copy in
+      ~/.local/bin may come first on your PATH).
     EOS
   end
 
